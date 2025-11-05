@@ -72,6 +72,8 @@ mmssms.db
 
 /data/data/com.whatsapp/files/key clave de cifrado de wathsapp
 
+ver historial de descargas:
+downloads.db	/data/data/com.android.providers.downloads/databases/downloads.db
 
 
 
